@@ -38,7 +38,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/AgrKrtenk.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/AgrKrtenk.pdf",
+    "diet": "Böcekler, örümcekler, kabuklular ve salyangozlarla beslenen etçil, aktif bir avcıdır; Ardahan'daki bir çalışmada avların en çoğunu karıncalar ve arılar gibi böcekler oluşturmuştur.",
+    "dietSource": "Çiçek ve ark. 2020, Russian Journal of Herpetology 27(1): 59-62 (özet) - https://reptile-database.reptarium.cz/species?genus=Darevskia&species=unisexualis"
   },
   {
     "id": "akbez-geyik-bocegi",
@@ -93,7 +95,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Akbz_geykbcg.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Akbz_geykbcg.pdf",
+    "diet": "Larvaları yerin altında çürümekte olan odunla beslenir; erginler nektar, düşmüş meyve ve ağaç özsuyu gibi sıvıları emer.",
+    "dietSource": "Wikipedia, Lucanus cervus - https://en.wikipedia.org/wiki/Lucanus_cervus"
   },
   {
     "id": "alageyik",
@@ -120,7 +124,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alageyik.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alageyik.pdf",
+    "diet": "Esnek beslenen, çoğunlukla ot yiyen bir geviş getirendir; sonbaharda meşe palamudu gibi yemişleri, kışın ise ot ile böğürtlen, yaban mersini gibi çalıları yer.",
+    "dietSource": "Wikipedia, European fallow deer - https://en.wikipedia.org/wiki/European_fallow_deer"
   },
   {
     "id": "anadolu-engeregi",
@@ -147,7 +153,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/AndlEngrek.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/AndlEngrek.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "avrupa-kirmizi-orman-karincasi",
@@ -174,7 +182,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Avrormankar.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Avrormankar.pdf",
+    "diet": "Çoğunlukla böcekler ve diğer küçük hayvanlarla beslenir; ayrıca yaprak bitlerinin salgıladığı tatlı balözünü toplar.",
+    "dietSource": "Wikipedia, Formica pratensis - https://en.wikipedia.org/wiki/Formica_pratensis"
   },
   {
     "id": "igdir-col-faresi",
@@ -197,7 +207,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Colfaresi.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Colfaresi.pdf",
+    "diet": "Çoğunlukla yeşil bitki kısımları ve tohumlarla beslenir; laboratuvar gözleminde en çok ot yemiş, doğada yuvası önünde çöl bitkisi tohumları görülmüştür.",
+    "dietSource": "Bulut 2021, Brazilian Journal of Biology (Dahl's jird çalışması) - https://www.scielo.br/j/bjb/a/6zMhtfYhnyXdYkTcMQVyqPn/?lang=en"
   },
   {
     "id": "cizgili-sirtlan",
@@ -245,7 +257,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/CzgSirtlan.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/CzgSirtlan.pdf",
+    "diet": "Ağırlıklı olarak leş yiyicidir; çoğunlukla toynaklı hayvan leşleriyle beslenir, kemik ve kıkırdağı da yer. Ara sıra tavşan, kemirgen, sürüngen ve kuş gibi küçük hayvanları avlar.",
+    "dietSource": "Wikipedia, Striped hyena - https://en.wikipedia.org/wiki/Striped_hyena"
   },
   {
     "id": "hatay-dag-ceylani",
@@ -272,7 +286,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Dagceylan.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Dagceylan.pdf",
+    "diet": "En çok ot ve çalılarla beslenir; otlamayı tercih eder, akasya gibi ağaçlar varsa alçak dalları ve körpe sürgünleri de yer. Suyu büyük ölçüde yediği bitkilerden ve çiyden alır.",
+    "dietSource": "Wikipedia, Mountain gazelle - https://en.wikipedia.org/wiki/Mountain_gazelle"
   },
   {
     "id": "dag-horozu",
@@ -348,7 +364,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Daghorozu.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Daghorozu.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "beyazbantli-dag-engeregi",
@@ -375,7 +393,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/DgEngrek.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/DgEngrek.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "firat-kaplumbagasi",
@@ -402,7 +422,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Firat_kap.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Firat_kap.pdf",
+    "diet": "Fırsatçı bir omnivordur; dışkı incelemelerinde en çok yengeç ve bitki kalıntıları bulunmuştur, ayrıca böcek, kuş ve balık kalıntıları da görülür. Leşle de beslendiği ve balıkçıların ağlarındaki balıkları aldığı bildirilir.",
+    "dietSource": "Wikipedia (en), Euphrates softshell turtle - https://en.wikipedia.org/wiki/Euphrates_softshell_turtle"
   },
   {
     "id": "hopa-engeregi",
@@ -429,7 +451,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/HopaEngrk.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/HopaEngrk.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "iskenderun-kertenkelesi",
@@ -463,7 +487,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/%C4%B0skenKert.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/%C4%B0skenKert.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "kafkas-semenderi",
@@ -518,7 +544,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Kafkas%20Semenderi%20T%C3%BCr%20Koruma%20Eylem%20Plan%C4%B1%20Kitab%C4%B1.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Kafkas%20Semenderi%20T%C3%BCr%20Koruma%20Eylem%20Plan%C4%B1%20Kitab%C4%B1.pdf",
+    "diet": "Toprakta veya sığ suda yaşayan omurgasızlarla beslenir; besinlerinin önemli bir bölümünü amfipodlar (küçük kabuklular) oluşturur.",
+    "dietSource": "Wikipedia (en), Caucasian salamander - https://en.wikipedia.org/wiki/Caucasian_salamander"
   },
   {
     "id": "karadeniz-alabaligi",
@@ -548,7 +576,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Karadenizalasi.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Karadenizalasi.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "kelaynak",
@@ -575,7 +605,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Kelaynak%20T%C3%BCr%20Eylem%20Plan%C4%B1.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Kelaynak%20T%C3%BCr%20Eylem%20Plan%C4%B1.pdf",
+    "diet": "Ağırlıklı olarak hayvansal besinlerle beslenir; gagasıyla toprağı yoklayarak avlanır, bu yüzden seyrek ve alçak otlu yumuşak zemin arar. Besinlerinin başında kertenkeleler ve böcekler (özellikle tenebrionid böcekleri) gelir; küçük memeliler, yerde yuva yapan kuşlar, salyangoz, akrep, örümcek ve tırtıl da yer.",
+    "dietSource": "Wikipedia (en), Northern bald ibis - https://en.wikipedia.org/wiki/Northern_bald_ibis"
   },
   {
     "id": "marmaris-semenderi",
@@ -609,7 +641,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Marmaris%20Semenderi%20T%C3%BCr%20Eylem%20Plan%C4%B1%2009.07.2018.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Marmaris%20Semenderi%20T%C3%BCr%20Eylem%20Plan%C4%B1%2009.07.2018.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "mersin-ili-akdeniz-foku",
@@ -671,7 +705,9 @@
         "approx": false
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/MersinFok.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/MersinFok.pdf",
+    "diet": "Balık, kabuklular ve yumuşakçalarla beslenir; ağırlıklı olarak ahtapot, kalamar, ıstakoz, kefal, yassı balık, ton balığı, sardalya ve yılan balığı yer. Çoğunlukla sığ kıyı sularında, ama 250 m derinliğe kadar da avlanabilir.",
+    "dietSource": "Wikipedia (en), Mediterranean monk seal - https://en.wikipedia.org/wiki/Mediterranean_monk_seal"
   },
   {
     "id": "mugla-ili-akdeniz-foku",
@@ -698,7 +734,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/MuglaFok1.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/MuglaFok1.pdf",
+    "diet": "Balık, kabuklular ve yumuşakçalarla beslenir; ağırlıklı olarak ahtapot, kalamar, ıstakoz, kefal, yassı balık, ton balığı, sardalya ve yılan balığı yer. Çoğunlukla sığ kıyı sularında, ama 250 m derinliğe kadar da avlanabilir.",
+    "dietSource": "Wikipedia (en), Mediterranean monk seal - https://en.wikipedia.org/wiki/Mediterranean_monk_seal"
   },
   {
     "id": "col-varani",
@@ -739,7 +777,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Nihai%20Rapor_Varan%20%281%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Nihai%20Rapor_Varan%20%281%29.pdf",
+    "diet": "Etçildir; en çok fare, yumurta ve balık gibi besinleri tercih eder, ayrıca diğer küçük memeliler, sürüngenler, kuşlar, amfibiler, böcekler ve bulabilirse leş yer.",
+    "dietSource": "Wikipedia (en), Desert monitor - https://en.wikipedia.org/wiki/Desert_monitor"
   },
   {
     "id": "sakalli-yarasa",
@@ -766,7 +806,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/SaklliYrs.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/SaklliYrs.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "saz-kedisi",
@@ -793,7 +835,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sazkedisi.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sazkedisi.pdf",
+    "diet": "Çoğunlukla küçük memelilerle (kemirgenler, tavşanlar) beslenir; kuş, balık, kurbağa, böcek ve küçük yılanları da yer. Kışın meyve de yiyebilir.",
+    "dietSource": "Wikipedia (en), Jungle cat - https://en.wikipedia.org/wiki/Jungle_cat"
   },
   {
     "id": "siraz-baligi",
@@ -816,7 +860,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Siraz.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Siraz.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "tavas-kurbagasi",
@@ -839,7 +885,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tavas%20kurbag%CC%86as%C4%B1%20tu%CC%88r%20eylem%20plan%C4%B1%2064%20sayfa.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tavas%20kurbag%CC%86as%C4%B1%20tu%CC%88r%20eylem%20plan%C4%B1%2064%20sayfa.pdf",
+    "diet": "Etçil beslenir; kabuklular, böcekler, örümceğimsiler ve salyangozlarla beslenir.",
+    "dietSource": "Wikipedia (en), Rana tavasensis (Düşen 2012'ye atfen) - https://en.wikipedia.org/wiki/Rana_tavasensis"
   },
   {
     "id": "tepeli-pelikan",
@@ -866,7 +914,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tepeli%20Pelikan%20Eylem%20Plan%C4%B1_V3.8%2012.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tepeli%20Pelikan%20Eylem%20Plan%C4%B1_V3.8%2012.pdf",
+    "diet": "Çoğunlukla bütün yutabileceği küçük-orta boy balıklarla (sazan, tatlı su levreği, turna balığı vb.) beslenir. Şafak ve alacakaranlıkta, sığ sularda balıkları kafasını suya daldırarak yakalar.",
+    "dietSource": "Wikipedia (en), Dalmatian pelican - https://en.wikipedia.org/wiki/Dalmatian_pelican"
   },
   {
     "id": "toy",
@@ -935,7 +985,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Toy.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Toy.pdf",
+    "diet": "Mevsime göre değişen, hem bitki hem hayvan yiyen bir kuştur; kışın çoğunlukla tohum ve yeşil bitkiler, yazın ise böcekler (özellikle yavrular için) yer. Yonca, baklagiller, tahıl tohumları ile böcekleri tercih eder.",
+    "dietSource": "Wikipedia (en), Great bustard - https://en.wikipedia.org/wiki/Great_bustard"
   },
   {
     "id": "turna",
@@ -969,7 +1021,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Turna.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Turna.pdf",
+    "diet": "Çoğunlukla bitkisel besinlerle (kök, yumru, yaprak, meyve, tohum) beslenir; kışın hasat sonrası tarlalarda artık tahıl yer. Yazın böcek, salyangoz, solucan gibi hayvansal besinler önem kazanır.",
+    "dietSource": "Wikipedia (en), Common crane - https://en.wikipedia.org/wiki/Common_crane"
   },
   {
     "id": "trakya-tosbagasi",
@@ -1003,7 +1057,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tu%CC%88r%20Eylem%20Plan%C4%B1%20Testudo%20hermanni.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tu%CC%88r%20Eylem%20Plan%C4%B1%20Testudo%20hermanni.pdf",
+    "diet": "Sabah ve ikindi saatlerinde çayırlarda dolaşıp bitki arar; yiyeceğini koku ile seçer. Yabani çiçek ve otlarla beslenir.",
+    "dietSource": "Wikipedia (en), Hermann's tortoise - https://en.wikipedia.org/wiki/Hermann%27s_tortoise"
   },
   {
     "id": "van-kertenkelesi",
@@ -1040,7 +1096,9 @@
         "approx": false
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Van%20Kertenkelesi.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Van%20Kertenkelesi.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "yer-yediuyuru",
@@ -1126,7 +1184,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Yer7uyuru.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Yer7uyuru.pdf",
+    "diet": "Yiyeceğini yerde ve açık alanlarda arar; böcek ve tohumlarla beslenir. Otlak, tahıl tarlası ve sürülmüş tarlaları yiyecek aramak için kullanır.",
+    "dietSource": "Wikipedia (en), Roach's mouse-tailed dormouse - https://en.wikipedia.org/wiki/Roach%27s_mouse-tailed_dormouse"
   },
   {
     "id": "avanos-keveni",
@@ -1149,7 +1209,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Acantholimon%20avanosicum%20%28Avanos%20keveni%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Acantholimon%20avanosicum%20%28Avanos%20keveni%29.pdf",
+    "diet": "Besinini fotosentezle kendisi üretir. Acantholimon cinsinde çiçekler iki farklı biçimli (heterostil) olup çiçek tozu ve tepecik tipleri ayrışır; tohumların kaliks içinde rüzgârla taşındığı tahmin edilir, ancak bu, cins için doğrulanmamış dolaylı bilgidir. Türe özel tozlaşma veya tohum yayılımı kaynağı bulunamadı.",
+    "dietSource": "Acantholimon cinsi (Bokhari derlemesi, RBGE Notes; Wikipedia Acantholimon), tür geneli için doğrudan kaynak yok: https://en.wikipedia.org/wiki/Acantholimon ; https://journals.rbge.org.uk/notes/article/download/2925/2745/12913"
   },
   {
     "id": "sari-dag-gulu",
@@ -1204,7 +1266,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Adonis%20cyllenea%20var.%20paryadrica%20%28Sar%C4%B1%20da%C4%9F%20g%C3%BCl%C3%BC%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Adonis%20cyllenea%20var.%20paryadrica%20%28Sar%C4%B1%20da%C4%9F%20g%C3%BCl%C3%BC%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "karaman-kayagulu",
@@ -1227,7 +1291,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Aethionema%20karamanicum%20%28Karaman%20kayag%C3%BCl%C3%BC%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Aethionema%20karamanicum%20%28Karaman%20kayag%C3%BCl%C3%BC%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "kabamayasil",
@@ -1255,7 +1321,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ajuga%20xylorrhiza%20%28Kabamayas%C4%B1l%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ajuga%20xylorrhiza%20%28Kabamayas%C4%B1l%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "yali-havacivasi",
@@ -1290,7 +1358,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alkanna%20mughlae%20%28Yal%C4%B1%20havacivas%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alkanna%20mughlae%20%28Yal%C4%B1%20havacivas%C4%B1%29.pdf",
+    "diet": "Besinini fotosentezle kendisi üretir. Türe özel tozlaşma bilgisi bulunamadı; akraba Alkanna orientalis'te çiçekleri çoğunlukla Anthophora pauperata adlı yalnız yaşayan arı ziyaret edip tozlaştırır (cins geneli için; türe özel kanıt yok).",
+    "dietSource": "Alansari (2018), Nottingham Üniv. doktora tezi (Alkanna orientalis): https://eprints.nottingham.ac.uk/id/eprint/52034"
   },
   {
     "id": "nezaket-kevkesi",
@@ -1318,7 +1388,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alyssum%20nezaketiae%20%28Nezaket%20kevkesi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Alyssum%20nezaketiae%20%28Nezaket%20kevkesi%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "govrek",
@@ -1345,7 +1417,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Anchusa%20limbata%20%28G%C3%B6vrek%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Anchusa%20limbata%20%28G%C3%B6vrek%29.pdf",
+    "diet": "Besinini fotosentezle kendisi üretir. Çiçekleri böceklerle tozlaşır (hangi böcek olduğu belirlenememiş); meyveleri (fındıksı yapılar) kendine özgü şekli sayesinde eğimli yerlerde yuvarlanarak, yağmur suyu veya rüzgârla yayılır.",
+    "dietSource": "Çinbilgel (2022), Morphology and Ecology of Anchusa limbata, Pak. J. Bot. 54(4): 1433-1444: https://www.pakbs.org/pjbot/papers/1650355677.pdf"
   },
   {
     "id": "tuz-kirgini",
@@ -1373,7 +1447,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Asparagus%20lycaonicus%20%28Tuzk%C4%B1rg%C4%B1n%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Asparagus%20lycaonicus%20%28Tuzk%C4%B1rg%C4%B1n%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "beypazari-geveni",
@@ -1400,7 +1476,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Astragalus%20beypazaricus%20%28Beypazar%C4%B1%20geveni%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Astragalus%20beypazaricus%20%28Beypazar%C4%B1%20geveni%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "er-geveni",
@@ -1434,7 +1512,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Astragalus%20bozakmanii%20%28Er%20geveni%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Astragalus%20bozakmanii%20%28Er%20geveni%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "nigde-obrizyasi",
@@ -1462,7 +1542,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Aubrieta%20vulcanica%20%28Ni%C4%9Fde%20obrizyas%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Aubrieta%20vulcanica%20%28Ni%C4%9Fde%20obrizyas%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "edirne-sumbulu",
@@ -1504,7 +1586,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Bellevalia%20edirnensis%20%28Edirne%20s%C3%BCmb%C3%BCl%C3%BC%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Bellevalia%20edirnensis%20%28Edirne%20s%C3%BCmb%C3%BCl%C3%BC%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "ayas-cancicegi",
@@ -1538,7 +1622,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20damboldtiana%20%28Aya%C5%9F%20%C3%A7an%C3%A7i%C3%A7e%C4%9Fi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20damboldtiana%20%28Aya%C5%9F%20%C3%A7an%C3%A7i%C3%A7e%C4%9Fi%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "tuylu-cancicegi",
@@ -1572,7 +1658,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20tomentosa%20%28T%C3%BCyl%C3%BC%20%C3%A7an%C3%A7i%C3%A7e%C4%9Fi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20tomentosa%20%28T%C3%BCyl%C3%BC%20%C3%A7an%C3%A7i%C3%A7e%C4%9Fi%29.pdf",
+    "diet": "Besinini fotosentezle kendisi üretir. Esas tozlaştırıcıları Xylocopa valga (marangoz arısı) ve Evylaeus setulellus (ter arısı) olarak belirlenmiştir; meyve tutumu %93,4, tohum tutumu %73,1'dir. Tohum yayılımı bilgisi kaynakta yoktur.",
+    "dietSource": "Subaşı & Güvensen (2025), Floral biology, pollination and reproductive success of Campanula tomentosa, Biological Diversity and Conservation 18(1): 20-30: https://dergipark.org.tr/en/pub/biodicon/article/1478456"
   },
   {
     "id": "ispir-cingiragi",
@@ -1599,7 +1687,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20troegerae%20%28%C4%B0spir%20%C3%A7%C4%B1ng%C4%B1ra%C4%9F%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Campanula%20troegerae%20%28%C4%B0spir%20%C3%A7%C4%B1ng%C4%B1ra%C4%9F%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "kulindor",
@@ -1627,7 +1717,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Centaure%20hermanni%20%28Kulindor%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Centaure%20hermanni%20%28Kulindor%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "peygamber-cicegi",
@@ -1650,7 +1742,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Centaurea%20aksoyi%20%28Peygamber%20%C3%A7i%C3%A7e%C4%9Fi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Centaurea%20aksoyi%20%28Peygamber%20%C3%A7i%C3%A7e%C4%9Fi%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel tozlaşma/tohum yayılma bilgisi bulunamadı; cins geneli için bilinen: Centaurea türlerinin bir kısmı (ör. C. amaena, C. lydia) böceklerle çaprazlanır ve kendine uyumsuzdur; tohumlar (tek tohumlu meyve) tüycük (pappus) ve kurumaya duyarlı brakte hareketleriyle yayılır.",
+    "dietSource": "Türkiye Centaurea araştırmaları: https://avesis.akdeniz.edu.tr/yayin/fc842887-eee8-4970-a787-c78b3e51a2dd/autecology-and-conservation-biology-of-centaurea-amaena-asteraceae ; Centaurea tohum yayılımı derlemesi: https://dergipark.org.tr/en/pub/biodicon/article/1628555"
   },
   {
     "id": "sultan-pelemiri",
@@ -1673,7 +1767,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Cephalaria%20tuteliana%20%28Sultan%20pelemiri%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Cephalaria%20tuteliana%20%28Sultan%20pelemiri%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Cephalaria türleri başta bal arıları ve bombus arıları olmak üzere arılar, çiçek sineklerinden ve kelebeklerle tozlaşır; meyve açılmayan, çiçek kalıntısı (kaliks) içinde bir tohumdur.",
+    "dietSource": "Cephalaria transsylvanica tozlaşma çalışması (PLoS ONE): https://pmc.ncbi.nlm.nih.gov/articles/PMC3968061 ; Dipsacaceae tanımı: https://www-archiv.fdm.uni-hamburg.de/b-online/delta/angio/www/dipsacac.htm"
   },
   {
     "id": "sinop-cigdemi",
@@ -1700,7 +1796,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Crocus%20specious%20subsp.%20xantholaimos%20%28Sinop%20%C3%A7i%C4%9Fdemi%29.PDF"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Crocus%20specious%20subsp.%20xantholaimos%20%28Sinop%20%C3%A7i%C4%9Fdemi%29.PDF",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: çiğdem (Crocus) türlerinde çaprazlanma yaygındır, çoğu türde kendine uyumsuzluk bildirilmiştir ve arılar veya çiçek sinekleri tozlaştırır. Bu kaynaklarda Crocus tohum yayılımına dair bilgi yok.",
+    "dietSource": "Crocus tozlaşma biyolojisi (PMC): https://pmc.ncbi.nlm.nih.gov/articles/PMC3440335 ; Crocus speciosus: https://www.paldat.org/pub/Crocus_speciosus"
   },
   {
     "id": "kizil-kaplanotu",
@@ -1728,7 +1826,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Dorycnium%20sanguineum%20%28K%C4%B1z%C4%B1l%20kaplanotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Dorycnium%20sanguineum%20%28K%C4%B1z%C4%B1l%20kaplanotu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Dorycnium türlerinde (ör. D. rectum) baklalar valfleri burkularak açılır; yakın baklagillerde tozlaşmayı çoğunlukla arılar yapar ve böcek ziyareti tohum tutumu için gereklidir.",
+    "dietSource": "Dorycnium rectum bakla tanımı ve yakın baklagiller: https://pmc.ncbi.nlm.nih.gov/articles/PMC3361249 ; Pladias: https://floraveg.eu/factsheet/default/112911"
   },
   {
     "id": "secmen-caksiri",
@@ -1751,7 +1851,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ekimia%20ozcan-secmenii%20%28Se%C3%A7men%20%C3%A7ak%C5%9F%C4%B1r%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ekimia%20ozcan-secmenii%20%28Se%C3%A7men%20%C3%A7ak%C5%9F%C4%B1r%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "guduk-ignelik",
@@ -1779,7 +1881,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Erodium%20hendrikii%20%28G%C3%BCd%C3%BCk%20i%C4%9Fnelik%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Erodium%20hendrikii%20%28G%C3%BCd%C3%BCk%20i%C4%9Fnelik%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen (Erodium cicutarium üzerinden): tohumlar meyvenin kuruyarak gerilmesiyle fırlatılır, ardından nem değişimiyle kıvrılan higroskopik kılçık tohumu toprak çatlağına gömer. Tozlaşma bilgisi bulunamadı.",
+    "dietSource": "Evangelista ve ark. 2011, J Exp Biol: https://www.pubmed.gov/21270299/ ; https://en.wikipedia.org/wiki/Erodium_cicutarium"
   },
   {
     "id": "kerkur",
@@ -1809,7 +1913,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ferula%20mervynii%20%28Kerk%C3%BCr%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Ferula%20mervynii%20%28Kerk%C3%BCr%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Ferula türleri çoğunlukla genelci böceklerle tozlaşır, meyveler kanatlı olup öncelikle rüzgârla yayılır, yerel olarak karıncalar ikincil yayıcı olabilir.",
+    "dietSource": "Scandiceae meyve yapısı çalışması (Plant Syst Evol 2019): https://link.springer.com/article/10.1007/s00606-019-01579-1 ; Ferula cins özeti: https://plantaedb.com/taxa/phylum/angiosperms/order/apiales/family/apiaceae/genus/ferula"
   },
   {
     "id": "baskil-lalesi",
@@ -1832,7 +1938,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Fritillaria%20baskilensis%20%28Baskil%20lalesi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Fritillaria%20baskilensis%20%28Baskil%20lalesi%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Türkiye'deki Fritillaria türlerinde tozlaşmayı ağırlıklı olarak bal arısı (Apis mellifera) ve bombus arıları yapar (ör. F. michailovskyi, F. aurea). Tohum yayılımına dair bilgi bulunamadı.",
+    "dietSource": "Fritillaria tozlaşma çalışmaları (Diversity, MDPI): https://mdpi.com/1424-2818/15/3/414 ; https://mdpi.com/1424-2818/14/12/1052"
   },
   {
     "id": "truva-kardeleni",
@@ -1855,7 +1963,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Galanthus%20trojanus%20%28Truva%20kardeleni%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Galanthus%20trojanus%20%28Truva%20kardeleni%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: kardelen (Galanthus) tohumlarında karıncaları çeken yağlı bir ek (elaiosom) bulunur ve tohum yayılımında karıncaların rolü olduğu varsayılır; ancak G. nivalis üzerindeki bir saha çalışması karıncaların yayma yararının belirgin olmadığını bildirmiştir. Tozlaşma bilgisi bulunamadı.",
+    "dietSource": "Prokop ve ark. 2022, Insects (G. nivalis): https://mdpi.com/2075-4450/13/4/386 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3440335"
   },
   {
     "id": "sari-afat",
@@ -1882,7 +1992,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Gentiana%20lutea%20%28Sar%C4%B1%20afat%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Gentiana%20lutea%20%28Sar%C4%B1%20afat%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Tür için bilinen: tozlaşmayı esas olarak bombus arıları yapar ve tohum oluşumu için tozlayıcılara ihtiyaç vardır; kapsüldeki yaklaşık 75 kanatlı tohum rüzgârla yayılır.",
+    "dietSource": "Gentiana lutea çalışması (PLOS ONE): https://pmc.ncbi.nlm.nih.gov/articles/PMC4501686 ; Pladias: https://pladias.cz/factsheet/default/5403"
   },
   {
     "id": "konya-meyani",
@@ -1905,7 +2017,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Glycyrrhiza%20iconica%20%28Konya%20meyan%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Glycyrrhiza%20iconica%20%28Konya%20meyan%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Glycyrrhiza çiçekleri böcekle (özellikle uzun dilli arılar) tozlaşır; meyve (bakla) çatlamaz veya geç çatlar ve yayılma birimi tohum ya da bakladır. Yayılma aracı kaynakta belirtilmemiştir.",
+    "dietSource": "FloraBase Glycyrrhiza: https://florabase.dbca.wa.gov.au/browse/profile/22432 ; Illinois Wildflowers: https://illinoiswildflowers.info/flower_insects/plants/wild_licorice.html"
   },
   {
     "id": "sumbul",
@@ -1932,7 +2046,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Hyacinthus%20orientalis%20subsp.%20chionophilus%20%28S%C3%BCmb%C3%BCl%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Hyacinthus%20orientalis%20subsp.%20chionophilus%20%28S%C3%BCmb%C3%BCl%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe (H. orientalis) ait bilgi: çiçekler nektarlı ve kokulu olup bal arısı gibi böceklerle tozlaşır; olgun kapsül üçe ayrılarak açılır. Tohum yayılma aracı kaynakta belirtilmez (FloraVeg: yerel, özelleşmemiş yayılma). Bilgi alt tür chionophilus için değil, türün geneli içindir.",
+    "dietSource": "Wikipedia Hyacinthus orientalis: https://en.wikipedia.org/wiki/Hyacinthus_orientalis ; FloraVeg: https://floraveg.eu/factsheet/default/118978"
   },
   {
     "id": "tuz-begendiotu",
@@ -1959,7 +2075,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iberis%20halophila%20%28Tuz%20be%C4%9Fendiotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iberis%20halophila%20%28Tuz%20be%C4%9Fendiotu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "kir-navruzu",
@@ -1987,7 +2105,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20farashae%20%28K%C4%B1rnavruzu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20farashae%20%28K%C4%B1rnavruzu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; Iris Oncocyclus grubu için bilinen (bu türün o grupta olduğu doğrulanmadı): nektarsızdır, geceyi çiçekte geçiren tek başına yaşayan erkek arılarla tozlaşır ve kendine uyumsuzdur. Tohum yayılımı bilgisi bulunamadı.",
+    "dietSource": "Pollination of Oncocyclus irises (Plant Biol 2005): https://www.thieme-connect.de/products/ejournals/html/10.1055/s-2005-837709 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3579445"
   },
   {
     "id": "pesmen-navruzu",
@@ -2015,7 +2135,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; Iris Oncocyclus grubu için bilinen (bu türün o grupta olduğu doğrulanmadı): nektarsızdır, geceyi çiçekte geçiren erkek arılarla tozlaşır ve kendine uyumsuzdur. Tohum yayılımı bilgisi bulunamadı.",
+    "dietSource": "Pollination of Oncocyclus irises (Plant Biol 2005): https://www.thieme-connect.de/products/ejournals/html/10.1055/s-2005-837709 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3579445"
   },
   {
     "id": "yer-sasali",
@@ -2038,7 +2160,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "malatya-kantaronu",
@@ -2066,7 +2190,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20peshmeniana%20%28Pe%C5%9Fmen%20navruzu%29%20Ornithogalum%20malatyanum%20%28Yer%20sasal%C4%B1%29%20Hypericum%20malatyanum%20%28Malatya%20kantaronu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "ak-navruz",
@@ -2093,7 +2219,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20stenophylla%20subsp.%20margaretiae%20%28Ak%20navruz%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Iris%20stenophylla%20subsp.%20margaretiae%20%28Ak%20navruz%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "ak-zambak",
@@ -2120,7 +2248,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Lilium%20candidum%20%28Ak%20zambak%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Lilium%20candidum%20%28Ak%20zambak%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel tozlaşma ve tohum yayılması kaynağı bulunamadı; yakın akraba Lilium pomponium'da tohumlar ince ve kanatlı olup rüzgârla yaklaşık 15 m taşınır, çiçekleri kendine uyumsuzdur (çapraz döllenir). Ak zambak tohumu kuru kapsülde oluşur.",
+    "dietSource": "Springer (Lilium pomponium çalışması, cins akrabası): https://link.springer.com/article/10.1007/s00442-020-04806-6 ; Pladias: https://www.pladias.cz/en/factsheet/default/3230"
   },
   {
     "id": "kum-emzigi",
@@ -2148,7 +2278,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Onosma%20propontica%20%28Kum%20emzi%C4%9Fi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Onosma%20propontica%20%28Kum%20emzi%C4%9Fi%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Onosma cinsi için bilinen: çiçekleri arılar ve yaban arıları tarafından tozlaştırılır. Türe özel tozlaşma/tohum yayılması bilgisi bulunamadı.",
+    "dietSource": "Teppner 1996, Onosma çalışması (cins geneli): https://static.uni-graz.at/fileadmin/_Persoenliche_Webseite/teppner_herwig/Publicationen/teppner-1996-onosma-bourgaei-spruneri-stellulata.pdf"
   },
   {
     "id": "gezertere",
@@ -2213,7 +2345,9 @@
         "approx": false
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Physoptychis%20hausknechtii%20%28Gezertere%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Physoptychis%20hausknechtii%20%28Gezertere%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "samsun-madimagi",
@@ -2243,7 +2377,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Polygonum%20samsunicum%20%28Samsun%20mad%C4%B1ma%C4%9F%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Polygonum%20samsunicum%20%28Samsun%20mad%C4%B1ma%C4%9F%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "disli-caksi",
@@ -2266,7 +2402,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Prangos%20denticulata%20%28Di%C5%9Fli%20%C3%A7ak%C5%9F%C4%B1r%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Prangos%20denticulata%20%28Di%C5%9Fli%20%C3%A7ak%C5%9F%C4%B1r%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Tozlaşma ve tohum yayılması için türe özel kaynak bulunamadı; yalnızca meyvenin geniş eliptik, yaklaşık 3 mm kanatlı ve dişli kenarlı olduğu bildirilmiştir.",
+    "dietSource": "Türkiye Bitkileri: https://turkiyebitkileri.com/fotoğraf-galerisi/apiaceae-maydanozgiller/prangos-delicakşır/prangos-denticulata.html"
   },
   {
     "id": "has-tulubasi",
@@ -2293,7 +2431,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20brevifimbriatus%20%28Has%20t%C3%BCl%C3%BCba%C5%9F%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20brevifimbriatus%20%28Has%20t%C3%BCl%C3%BCba%C5%9F%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Centaurea cinsi için bilinen: böcekler (özellikle yabani arılar) çiçekleri ziyaret eder; tohumlar (aken) bazı türlerde karıncalarla ve hayvanlarla yayılır. Psephellus için doğrudan kaynak bulunamadı.",
+    "dietSource": "Centaurea cinsi (Psephellus'un eski grubu) için kaynak: https://link.springer.com/article/10.1007/s11258-021-01129-1 ; https://bioone.org/journals/Environmental-Entomology/volume-35/issue-2/0046-225X-35.2.326/Myrmecochory-of-the-Exotic-Plant-Centaurea-maculosa--A-Potential/10.1603/0046-225X-35.2.326.full"
   },
   {
     "id": "koyak-tulubasi",
@@ -2321,7 +2461,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20hadimensis%20%28Koyak%20t%C3%BCl%C3%BCba%C5%9F%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20hadimensis%20%28Koyak%20t%C3%BCl%C3%BCba%C5%9F%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Centaurea cinsi için bilinen: böcekler (özellikle yabani arılar) çiçekleri ziyaret eder; tohumlar (aken) bazı türlerde karıncalarla ve hayvanlarla yayılır. Psephellus için doğrudan kaynak bulunamadı.",
+    "dietSource": "Centaurea cinsi (Psephellus'un eski grubu) için kaynak: https://link.springer.com/article/10.1007/s11258-021-01129-1 ; https://bioone.org/journals/Environmental-Entomology/volume-35/issue-2/0046-225X-35.2.326/Myrmecochory-of-the-Exotic-Plant-Centaurea-maculosa--A-Potential/10.1603/0046-225X-35.2.326.full"
   },
   {
     "id": "yurt-tulubasi",
@@ -2349,7 +2491,9 @@
         "approx": false
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20turcicus%20%28Yurt%20t%C3%BCl%C3%BCba%C5%9F%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Psephellus%20turcicus%20%28Yurt%20t%C3%BCl%C3%BCba%C5%9F%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Centaurea cinsi için bilinen: böcekler (özellikle yabani arılar) çiçekleri ziyaret eder; tohumlar (aken) bazı türlerde karıncalarla ve hayvanlarla yayılır. Psephellus için doğrudan kaynak bulunamadı.",
+    "dietSource": "Centaurea cinsi (Psephellus'un eski grubu) için kaynak: https://link.springer.com/article/10.1007/s11258-021-01129-1 ; https://bioone.org/journals/Environmental-Entomology/volume-35/issue-2/0046-225X-35.2.326/Myrmecochory-of-the-Exotic-Plant-Centaurea-maculosa--A-Potential/10.1603/0046-225X-35.2.326.full"
   },
   {
     "id": "mevzek",
@@ -2372,7 +2516,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Pseudodelphinium%20turcicum%20%28Mevzek%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Pseudodelphinium%20turcicum%20%28Mevzek%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "aydin-gasagi",
@@ -2400,7 +2546,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rhaponticoides%20mykalea%20%28Ayd%C4%B1n%20ga%C5%9Fa%C4%9F%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rhaponticoides%20mykalea%20%28Ayd%C4%B1n%20ga%C5%9Fa%C4%9F%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "dag-gulu",
@@ -2423,7 +2571,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rhodothamnus%20sessilifolius%20%28Da%C4%9F%20g%C3%BCl%C3%BC%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rhodothamnus%20sessilifolius%20%28Da%C4%9F%20g%C3%BCl%C3%BC%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "dicle-korugu",
@@ -2450,7 +2600,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rosularia%20blepharophylla%20%28Dicle%20koru%C4%9Fu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Rosularia%20blepharophylla%20%28Dicle%20koru%C4%9Fu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "koca-soda",
@@ -2498,7 +2650,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Salsola%20grandis%20%28Koca%20soda%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Salsola%20grandis%20%28Koca%20soda%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "siirt-adacayi",
@@ -2528,7 +2682,9 @@
         "approx": false
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Salvia%20siirtica%20%28Siirt%20ada%C3%A7ay%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Salvia%20siirtica%20%28Siirt%20ada%C3%A7ay%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Salvia cinsi için bilinen: çiçekler arılar tarafından özel bir yaylı sap (kaldıraç) düzeneğiyle tozlaştırılır; küçük fındıksı meyveler su, rüzgâr, hayvan, karınca veya yerçekimiyle yayılabilir, ıslanınca mukus salgılayanlar vardır. Türe özel bilgi bulunamadı.",
+    "dietSource": "Botanical Review 2017, Salvia meyve ve tohum yayılımı derlemesi (cins geneli): https://link.springer.com/10.1007/s12229-017-9189-y"
   },
   {
     "id": "karausmen",
@@ -2556,7 +2712,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Saponaria%20karapinarensis%20%28Kara%C3%BC%C5%9Fmen%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Saponaria%20karapinarensis%20%28Kara%C3%BC%C5%9Fmen%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için Saponaria çiçekleri çok sayıda, beş taçyapraklı ve pembe-beyaz renklidir (tozlaşmaya dair ayrıntı kaynakta yok).",
+    "dietSource": "Vikipedi: Saponaria — https://en.wikipedia.org/wiki/Saponaria"
   },
   {
     "id": "hos-sumbul",
@@ -2584,7 +2742,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Scilla%20mesopotamica%20%28Ho%C5%9F%20s%C3%BCmb%C3%BCl%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Scilla%20mesopotamica%20%28Ho%C5%9F%20s%C3%BCmb%C3%BCl%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; Scilla cinsi için kaynakta tozlaşma ya da tohum yayılımı bilgisi yok, yalnızca erken ilkbaharda çiçek açtığı belirtiliyor. Erken çiçek açan bazı Scilla türlerinde tohumların karıncalarla taşındığı (Scilla bifolia için) bilinir, ancak bu tür için doğrulanmış değil.",
+    "dietSource": "Vikipedi: Scilla — https://en.wikipedia.org/wiki/Scilla ; Prokop ve ark. 2022 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9024485/"
   },
   {
     "id": "trabzon-kanaryaotu",
@@ -2619,7 +2779,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Senecio%20trapezuntinus%20%28Trabzon%20kanaryaotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Senecio%20trapezuntinus%20%28Trabzon%20kanaryaotu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "bozdag-sivri-cayi",
@@ -2647,7 +2809,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sideritis%20tmolea%20%28Bozda%C4%9F%20sivri%20%C3%A7ay%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sideritis%20tmolea%20%28Bozda%C4%9F%20sivri%20%C3%A7ay%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Sideritis türleri böceklerce, özellikle arılarca tozlaştırılır (S. scardica ve S. romana örneklerinde arı ziyaretçiler bildirilmiştir). Tohum yayılımı için kaynak bulunamadı.",
+    "dietSource": "Vikipedi: Sideritis romana https://en.wikipedia.org/wiki/Sideritis_romana ; Horticulture Journal USAMV 2023 https://horticulturejournal.usamv.ro/pdf/2023/issue_1/Art107.pdf"
   },
   {
     "id": "denizli-nakili",
@@ -2675,7 +2839,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Silene%20denizliensis%20%28Denizli%20Nak%C4%B1l%C4%B1%29_Amphoricarpos%20praedictus%20%28Testiotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Silene%20denizliensis%20%28Denizli%20Nak%C4%B1l%C4%B1%29_Amphoricarpos%20praedictus%20%28Testiotu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Silene çiçeklerini sinekler gibi böcekler ziyaret eder. Tohum yayılımı için kaynak bulunamadı.",
+    "dietSource": "Vikipedi: Silene — https://en.wikipedia.org/wiki/Silene"
   },
   {
     "id": "testi-otu",
@@ -2703,7 +2869,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Silene%20denizliensis%20%28Denizli%20Nak%C4%B1l%C4%B1%29_Amphoricarpos%20praedictus%20%28Testiotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Silene%20denizliensis%20%28Denizli%20Nak%C4%B1l%C4%B1%29_Amphoricarpos%20praedictus%20%28Testiotu%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "erzincan-sutotu",
@@ -2730,7 +2898,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sonchus%20erzincanicus%20%28Erzincan%20s%C3%BCtotu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Sonchus%20erzincanicus%20%28Erzincan%20s%C3%BCtotu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Sonchus meyveleri tek tohumludur, çatlamaz ve karahindiba benzeri tüycüklere (papus) sahiptir; tohumlar rüzgârla yayılır. Tozlaşma bilgisi kaynakta yok.",
+    "dietSource": "Vikipedi: Sonchus — https://en.wikipedia.org/wiki/Sonchus"
   },
   {
     "id": "carsak-cayi",
@@ -2758,7 +2928,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Stachys%20bayburtensis%20%28%C3%87ar%C5%9Fak%20%C3%A7ay%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Stachys%20bayburtensis%20%28%C3%87ar%C5%9Fak%20%C3%A7ay%C4%B1%29.pdf",
+    "diet": "",
+    "dietSource": ""
   },
   {
     "id": "alligelin",
@@ -2814,7 +2986,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tchihatchewia%20isatidea%20%28All%C4%B1gelin%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tchihatchewia%20isatidea%20%28All%C4%B1gelin%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; akraba Isatis türlerinde meyvenin tek tohumlu, çatlamayan ve kanatlı olduğu bildirilmiştir (cins geneli yakın akraba bilgisi), tozlaşma bilgisi yok.",
+    "dietSource": "Ding ve ark., PLoS ONE 2015 https://pmc.ncbi.nlm.nih.gov/articles/PMC4626048"
   },
   {
     "id": "eber-sarisi",
@@ -2844,7 +3018,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Thermopsis%20turcica%20%28Eber%20sar%C4%B1s%C4%B1%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Thermopsis%20turcica%20%28Eber%20sar%C4%B1s%C4%B1%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Eber ve Akşehir popülasyonları üzerine histolojik bir çalışmada türün kendi ya da başka popülasyonun poleniyle döllenebildiği (kendine uyumlu) bulunmuştur; böcek saldırıları sağlıklı tohum oluşumunu azaltan önemli bir tehdittir. Tozlaştırıcı ve tohum yayılımı bilgisi bulunamadı.",
+    "dietSource": "Sabancı Üniv. araştırma arşivi https://research.sabanciuniv.edu/id/eprint/25518/1/The_Determination_of_SelfCompabilitiy_Status_of_Thermopsis_turcica_Through_Histological_Analysis.pdf"
   },
   {
     "id": "manisa-lalesi",
@@ -2871,7 +3047,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tulipa%20orphanidea%20%28Manisa%20lalesi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Tulipa%20orphanidea%20%28Manisa%20lalesi%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel tozlaşma bilgisi bulunamadı. Tohumlarında özel bir yayılma yapısı yoktur ve genellikle bitkinin yakınına düşer; rüzgâr kapsülü sallayarak küçük bir rol oynayabilir. Tohum olgunlaşmada embriyo gelişmemiştir ve çimlenme için soğuk (5-10 °C) gerekir. Cins geneli için lale çiçekleri nektar üretmez.",
+    "dietSource": "FloraVeg.eu https://floraveg.eu/factsheet/default/136366 ; Plants 2023 https://mdpi.com/2223-7747/12/9/1859 ; Vikipedi: Tulipa — https://en.wikipedia.org/wiki/Tulipa"
   },
   {
     "id": "terli-sigirkuyrugu",
@@ -2899,7 +3077,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20adenocaulon%20%28Terli%20s%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20adenocaulon%20%28Terli%20s%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Verbascum çiçeklerini başlıca yaban arıları (bombus) ile diğer arılar ve sinekler tozlaştırır; meyve, çok sayıda küçük tohum içeren kuru bir kapsüldür.",
+    "dietSource": "Vikipedi: Verbascum thapsus https://en.wikipedia.org/wiki/Verbascum_thapsus ; RHS https://www.rhs.org.uk/plants/verbascum"
   },
   {
     "id": "riva-sigirkuyrugu",
@@ -2933,7 +3113,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20bugulifolium%20%28Riva%20S%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20bugulifolium%20%28Riva%20S%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Verbascum çiçeklerini başlıca yaban arıları (bombus) ile diğer arılar ve sinekler tozlaştırır; meyve, çok sayıda küçük tohum içeren kuru bir kapsüldür.",
+    "dietSource": "Vikipedi: Verbascum thapsus https://en.wikipedia.org/wiki/Verbascum_thapsus ; RHS https://www.rhs.org.uk/plants/verbascum"
   },
   {
     "id": "sigirkuyrugu",
@@ -2956,7 +3138,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20eskisehirensis%20%28S%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20eskisehirensis%20%28S%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Verbascum çiçeklerini başlıca yaban arıları (bombus) ile diğer arılar ve sinekler tozlaştırır; meyve, çok sayıda küçük tohum içeren kuru bir kapsüldür.",
+    "dietSource": "Vikipedi: Verbascum thapsus https://en.wikipedia.org/wiki/Verbascum_thapsus ; RHS https://www.rhs.org.uk/plants/verbascum"
   },
   {
     "id": "gok-sigirkuyrugu",
@@ -2979,7 +3163,9 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20yurtkuranium%20%28G%C3%B6k%20s%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Verbascum%20yurtkuranium%20%28G%C3%B6k%20s%C4%B1%C4%9F%C4%B1rkuyru%C4%9Fu%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Verbascum çiçeklerini başlıca yaban arıları (bombus) ile diğer arılar ve sinekler tozlaştırır; meyve, çok sayıda küçük tohum içeren kuru bir kapsüldür.",
+    "dietSource": "Vikipedi: Verbascum thapsus https://en.wikipedia.org/wiki/Verbascum_thapsus ; RHS https://www.rhs.org.uk/plants/verbascum"
   },
   {
     "id": "karacafigi",
@@ -3007,6 +3193,8 @@
         "approx": true
       }
     ],
-    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Vicia%20parvula%20%28Karacafi%C4%9Fi%29.pdf"
+    "pdf": "https://www.tarimorman.gov.tr/DKMP/BelgelerArsiv/T%C3%9CR%20EYLEM%20PLANI/Vicia%20parvula%20%28Karacafi%C4%9Fi%29.pdf",
+    "diet": "Bitki besinini fotosentezle kendisi üretir. Türe özel bilgi bulunamadı; cins geneli için bilinen: Vicia çiçeklerini bombus arıları, bal arıları, yalnız arılar ve diğer böcekler tozlaştırır. Tohum yayılımı bilgisi bulunamadı.",
+    "dietSource": "Vikipedi: Vicia — https://en.wikipedia.org/wiki/Vicia"
   }
 ]

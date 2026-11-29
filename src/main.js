@@ -176,7 +176,7 @@ function viewSpecies(id) {
     </dl>
     <h3 class="section-title">Beslenme</h3>
     <p>${s.diet ? esc(s.diet) : '<span class="badge">Bilgi eklenecek</span>'}</p>
-    ${s.diet && s.dietSource && s.diet !== 'Bilgi eklenecek' ? `<div class="sc">Kaynak: ${/^https?:\/\//.test((s.dietSource.match(/https?:\/\/\S+/) || [''])[0]) ? esc(s.dietSource.replace(/\s*https?:\/\/\S+/, '')) + ' · <a href="' + esc(s.dietSource.match(/https?:\/\/\S+/)[0]) + '" target="_blank" rel="noopener">bağlantı</a>' : esc(s.dietSource)}</div>` : ''}
+    ${s.diet && s.dietSource ? `<div class="sc">Kaynak: ${esc(s.dietSource.replace(/\s*https?:\/\/\S+/g, '').replace(/[\s:;·-]+$/, ''))}${(s.dietSource.match(/https?:\/\/[^\s;]+/g) || []).map((u, n) => ` · <a href="${esc(u)}" target="_blank" rel="noopener">bağlantı${n ? ' ' + (n + 1) : ''}</a>`).join('')}</div>` : ''}
     <h3 class="section-title">Yayılış lokaliteleri</h3>
     ${locs.length ? `<div id="m" class="map"></div>
       <ul>${locs.map((l) => `<li>${esc(l.name)}${l.approx ? ' <span class="badge">yaklaşık</span>' : ''}${l.user ? ' <span class="badge loc">kullanıcı</span>' : ''}</li>`).join('')}</ul>`
