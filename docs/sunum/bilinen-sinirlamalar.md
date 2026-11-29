@@ -26,10 +26,10 @@ Yapay zekâ bazen hata yapabilir. Kesin bilgi için tür sayfalarındaki kaynakl
 ## Jüri Soru-Cevap
 
 **S1: Bildirim her telefonda çalışıyor mu?**
-C: Çoğu Android telefonda çalışıyor. Honor, Huawei ve Xiaomi'de telefonun pil yöneticisi uygulamamızı donduruyor. Bu yüzden bildirim, uygulama açılınca geliyor. Üç farklı yöntem denedik ve sorunun bizim kodumuzdan değil, telefonun kendisinden kaynaklandığını belgeledik. Çözüm olarak bildirimleri sunucudan gönderen bir sistem (Firebase) kurduk. Bir sonraki adımımız bunu test etmek.
+C: Henüz her telefonda güvenilir çalışmıyor. Honor, Huawei ve Xiaomi'de telefonun pil yöneticisi uygulamamızı donduruyor. Bu yüzden bildirim, uygulama açılınca geliyor. Üç farklı yöntem denedik ve sorunun bizim kodumuzdan değil, telefonun kendisinden kaynaklandığını belgeledik. Çözüm olarak bildirimleri sunucudan gönderen bir sistem (Firebase) kurduk. Bir sonraki adımımız bunu test etmek.
 
 *Ek soru: "Sunucudan bildirim gizlilik sorunu yaratmaz mı?"*
-C: Evet, bunun için sunucunun kullanıcının konumunu bilmesi gerekiyor. Bu yüzden önce kullanıcıdan açık izin alacağız ve yalnızca gereken bilgiyi göndereceğiz.
+C: Dikkat edilmesi gereken bir nokta bu. Bunun için sunucunun kullanıcının konumunu bilmesi gerekiyor. Bu yüzden önce kullanıcıdan açık izin alacağız ve yalnızca gereken bilgiyi göndereceğiz.
 
 **S2: Hassas türlerin konumunu göstermek kaçakçılara yardım etmez mi?**
 C: Bu yüzden hassas türlerin kesin konumunu göstermiyoruz. Konumu 10 km'lik karelere genelleştiriyoruz. Böylece türün bölgesi görünüyor ama tam yeri bulunamıyor.
