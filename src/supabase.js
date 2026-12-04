@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { snapPoint } from './privacy.js';
 
 const url = import.meta.env.VITE_SUPABASE_URL;
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY;
@@ -40,9 +41,12 @@ export async function addSighting(s) {
 // Herkese açık: yalnızca onaylı kayıtlar.
 export async function getApprovedSightings() {
   if (!supabase) return [];
-  const { data, error } = await supabase.from('sightings').select('*').eq('status', 'approved');
-  if (error) { console.warn(error); return []; }
-  return data;
+  // Önce konumu zaten genelleştiren görünümü dene; yoksa tabloyu oku.
+  // Her iki durumda da koordinatlar istemcide ızgaraya yuvarlanır (tam nokta gösterilmez).
+  let res = await supabase.from('sightings_public').select('*');
+  if (res.error) res = await supabase.from('sightings').select('*').eq('status', 'approved');
+  if (res.error) { console.warn(res.error); return []; }
+  return res.data.map((r) => ({ ...r, ...snapPoint(r.lat, r.lng) }));
 }
 
 export function getLocalSightings() { return readLocal(); }

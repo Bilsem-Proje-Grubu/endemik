@@ -3,8 +3,9 @@ import L from 'leaflet';
 import './style.css';
 import species from './data/species.json';
 import { hasBackend, addSighting, getApprovedSightings, getLocalSightings, adminLogin, adminLogout, adminSession, adminList, adminSetStatus } from './supabase.js';
-import { startWatching, stopWatching, notifyEnabled, speciesNear } from './geo.js';
+import { startWatching, stopWatching, notifyEnabled, speciesNear, getPrefs, setPrefs } from './geo.js';
 import { aiFillSpeciesInfo } from './ai.js';
+import { USER_RADIUS_KM, threatCode, THREAT_COLOR, THREAT_LABEL } from './privacy.js';
 
 const app = document.getElementById('app');
 const LIST_PAGE = 'https://www.tarimorman.gov.tr/DKMP/Menu/49/Tur-Eylem-Planlari';
@@ -64,7 +65,7 @@ function viewHome() {
 
 // ---------- Tür detayı ----------
 function allLocalities(s) {
-  const extra = approved.filter((a) => a.species_id === s.id).map((a) => ({ name: 'Kullanıcı kaydı', lat: a.lat, lng: a.lng, radiusKm: 3, user: true }));
+  const extra = approved.filter((a) => a.species_id === s.id).map((a) => ({ name: 'Kullanıcı kaydı', lat: a.lat, lng: a.lng, radiusKm: USER_RADIUS_KM, user: true }));
   return [...s.localities, ...extra];
 }
 function viewSpecies(id) {
@@ -76,7 +77,7 @@ function viewSpecies(id) {
     ${thumb(s, 'hero')}
     ${s.imageCredit ? `<div class="sc" style="text-align:right">Fotoğraf: ${esc(s.imageCredit.author || 'Wikimedia Commons')} · <a href="${esc(s.imageCredit.source)}" target="_blank" rel="noopener">${esc(s.imageCredit.license)}</a></div>` : ''}
     <h1>${esc(s.name)}</h1>
-    <div class="sci">${esc(s.sci)} · ${s.group === 'fauna' ? 'Fauna' : 'Flora'}</div>
+    <div class="sci">${esc(s.sci)} · ${s.group === 'fauna' ? 'Fauna' : 'Flora'}${threatCode(s) ? ` · <span class="badge" style="background:${THREAT_COLOR[threatCode(s)]};color:#111">${esc(THREAT_LABEL[threatCode(s)])}</span>` : ''}</div>
     ${s.description ? `<p>${esc(s.description)}</p>` : '<p class="note">Bu tür için ayrıntılı bilgi henüz eklenmedi. Kaynak: Tür Eylem Planı.</p>'}
     <dl class="kv">
       ${row('Morfolojik özellikler', s.morphology)}
@@ -101,12 +102,14 @@ function viewSpecies(id) {
 
 // ---------- Genel harita ----------
 function viewMap() {
-  shell('<h2 class="section-title">Yayılış haritası</h2><div id="m" class="map tall"></div><p class="note" id="mi">Konumunuz için Ayarlar’dan bildirimi açın.</p>', 'map');
+  shell(`<h2 class="section-title">Yayılış haritası</h2><div id="m" class="map tall"></div><p class="note" id="mi">Konumunuz için Ayarlar’dan bildirimi açın.</p>
+    <div class="legend">Dolgu = tehdit kategorisi: ${Object.keys(THREAT_COLOR).map((k) => `<span><i style="background:${THREAT_COLOR[k]}"></i>${THREAT_LABEL[k]}</span>`).join(' ')} <span><i style="background:#888;opacity:.3"></i>Kategori verisi eklenmedi</span><br>Çerçeve: sarı = fauna, yeşil = flora. Daireler yaklaşık alandır; kesin nokta değildir.</div>`, 'map');
   map = L.map('m').setView([39, 35], 6);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap' }).addTo(map);
   for (const s of species) for (const l of allLocalities(s)) {
-    L.circle([l.lat, l.lng], { radius: (l.radiusKm || 5) * 1000, color: s.group === 'fauna' ? '#e8b84a' : '#6fcf4f', weight: 2 })
-      .bindPopup(`<b>${esc(s.name)}</b><br>${esc(l.name)}<br><a href="#/tur/${s.id}">Detay</a>`).addTo(map);
+    const tc = threatCode(s);
+    L.circle([l.lat, l.lng], { radius: (l.radiusKm || 5) * 1000, color: s.group === 'fauna' ? '#e8b84a' : '#6fcf4f', weight: 2, fillColor: tc ? THREAT_COLOR[tc] : '#888', fillOpacity: tc ? 0.5 : 0.15 })
+      .bindPopup(`<b>${esc(s.name)}</b>${tc ? ` <span class="badge">${tc}</span>` : ''}<br>${esc(l.name)}<br><a href="#/tur/${s.id}">Detay</a>`).addTo(map);
   }
   navigator.geolocation?.getCurrentPosition((p) => {
     const me = { lat: p.coords.latitude, lng: p.coords.longitude };
@@ -130,7 +133,7 @@ function viewAdd(preselect) {
       <div class="row"><button type="button" class="btn ghost" id="ai">✨ Tür bilgisini yapay zekâ ile doldur (demo)</button></div>
       <div id="aiout"></div>
       <button class="btn" type="submit">Gönder</button>
-      <p class="note">Kayıtlar yönetici onayından sonra yayınlanır.</p>
+      <p class="note">Kayıtlar yönetici onayından sonra yayınlanır. Koruma için herkese açık haritada tam noktanız değil, yaklaşık ${USER_RADIUS_KM} km’lik bir alan gösterilir. Tam koordinatı yalnızca yönetici görür.</p>
     </form>`, 'add');
   const f = document.getElementById('f');
   let ai = null;
@@ -166,12 +169,20 @@ function viewSettings() {
   shell(`<h2 class="section-title">Ayarlar</h2>
     <div class="panel"><b>Yakındaki tür bildirimi</b>
       <p class="note">Bir türün yayılış lokalitesine girdiğinizde bildirim gönderilir. Tarayıcı tabanlı (PWA) olduğu için güvenilir çalışması uygulama açıkken ya da kısa süre arka plandayken mümkündür.</p>
+      <label>Tür grubu<select id="pg"><option value="all">Fauna ve flora</option><option value="fauna">Sadece fauna</option><option value="flora">Sadece flora</option></select></label>
+      <label>Uyarı mesafesi (lokalite sınırına ek)<select id="pb"><option value="0">Sadece içindeyken</option><option value="5">+5 km</option><option value="10">+10 km</option><option value="25">+25 km</option></select></label>
+      <label>Aynı tür için tekrar bildirim<select id="pc"><option value="6">6 saat</option><option value="24">24 saat</option><option value="72">3 gün</option><option value="168">1 hafta</option></select></label>
       <button class="btn ${on ? 'ghost' : ''}" id="nt">${on ? 'Bildirimi kapat' : 'Bildirimi aç'}</button>
       <div id="st" class="sci"></div></div>
     <div class="panel"><b>Sunucu durumu</b><p>${hasBackend ? 'Supabase bağlı.' : 'Supabase bağlı değil (yerel mod).'}</p>
       ${local.length ? `<p>Bu cihazda gönderilmemiş ${local.length} kayıt var.</p>` : ''}</div>
     <div class="panel"><b>Hakkında</b><p>Veriler Doğa Koruma ve Milli Parklar Genel Müdürlüğü <a href="${LIST_PAGE}" target="_blank" rel="noopener">Tür Eylem Planları</a> sayfasından alınmıştır. Lokaliteler yaklaşık konumdur.</p>
       <p><a href="#/yonetim">Yönetici girişi</a></p></div>`, 'set');
+  const pr = getPrefs();
+  for (const [id, k] of [['pg', 'group'], ['pb', 'bufferKm'], ['pc', 'cooldownH']]) {
+    const el = document.getElementById(id); el.value = String(pr[k]);
+    el.onchange = () => setPrefs({ [k]: k === 'group' ? el.value : +el.value });
+  }
   document.getElementById('nt').onclick = async () => {
     if (notifyEnabled()) { stopWatching(); return viewSettings(); }
     try {

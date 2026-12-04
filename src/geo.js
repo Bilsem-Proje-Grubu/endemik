@@ -1,6 +1,10 @@
+import { USER_RADIUS_KM } from './privacy.js';
 const KEY_ENABLED = 'endemik.notify';
 const KEY_SEEN = 'endemik.seen';
-const COOLDOWN_MS = 24 * 3600 * 1000;
+const KEY_PREFS = 'endemik.prefs';
+const DEFAULTS = { group: 'all', bufferKm: 0, cooldownH: 24 };
+export function getPrefs() { try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY_PREFS) || '{}') }; } catch { return { ...DEFAULTS }; } }
+export function setPrefs(p) { try { localStorage.setItem(KEY_PREFS, JSON.stringify({ ...getPrefs(), ...p })); } catch { /* yoksay */ } }
 
 export function distanceKm(a, b) {
   const R = 6371, rad = Math.PI / 180;
@@ -17,12 +21,13 @@ function markSeen(id) { const s = seen(); s[id] = Date.now(); try { localStorage
 let watchId = null;
 
 // Kullanıcının bulunduğu lokalitedeki türleri döndürür.
-export function speciesNear(pos, species, extra = []) {
+export function speciesNear(pos, species, extra = [], prefs = getPrefs()) {
   const hits = [];
   for (const sp of species) {
-    const locs = [...(sp.localities || []), ...extra.filter((e) => e.species_id === sp.id).map((e) => ({ name: 'Kullanıcı kaydı', lat: e.lat, lng: e.lng, radiusKm: 3 }))];
+    if (prefs.group !== 'all' && sp.group !== prefs.group) continue;
+    const locs = [...(sp.localities || []), ...extra.filter((e) => e.species_id === sp.id).map((e) => ({ name: 'Kullanıcı kaydı', lat: e.lat, lng: e.lng, radiusKm: USER_RADIUS_KM }))];
     for (const loc of locs) {
-      if (distanceKm(pos, loc) <= (loc.radiusKm || 5)) { hits.push({ sp, loc }); break; }
+      if (distanceKm(pos, loc) <= (loc.radiusKm || 5) + (+prefs.bufferKm || 0)) { hits.push({ sp, loc }); break; }
     }
   }
   return hits;
@@ -51,7 +56,7 @@ export async function startWatching(getSpecies, getExtra, onHit) {
     onHit?.(pos, hits);
     const s = seen();
     for (const { sp, loc } of hits) {
-      if (Date.now() - (s[sp.id] || 0) < COOLDOWN_MS) continue;
+      if (Date.now() - (s[sp.id] || 0) < getPrefs().cooldownH * 3600 * 1000) continue;
       markSeen(sp.id);
       if ('Notification' in window && Notification.permission === 'granted') notify(sp, loc);
     }

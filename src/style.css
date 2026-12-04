@@ -57,3 +57,7 @@ form.f input, form.f select, form.f textarea { padding: 11px 12px; border-radius
 .nav a { display: grid; place-items: center; align-content: center; gap: 2px; color: var(--muted); text-decoration: none; font-size: 12px; }
 .nav a span { font-size: 22px; line-height: 1; }
 .nav a.on { color: var(--accent); }
+
+.legend{font-size:12px;line-height:1.9;color:var(--muted,#aaa);margin:8px 0}
+.legend span{display:inline-block;margin-right:10px;white-space:nowrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-2px}
