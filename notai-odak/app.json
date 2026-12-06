@@ -17,10 +17,17 @@
         "android.permission.SYSTEM_ALERT_WINDOW",
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "ios": {
-      "bundleIdentifier": "com.notai.odak"
+      "bundleIdentifier": "com.notai.odak",
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Konuşmanızı metne çevirmek için gerekir.",
+        "NSMicrophoneUsageDescription": "Notları sesle yazmak için mikrofon gerekir."
+      }
     },
     "plugins": [
       [
@@ -40,6 +47,12 @@
       "image": "./assets/icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#5b5bf0"
+    },
+    "owner": "bilsem_proje",
+    "extra": {
+      "eas": {
+        "projectId": "5adbaca3-5d59-4c3f-821b-cdda0571bdd6"
+      }
     }
   }
 }
