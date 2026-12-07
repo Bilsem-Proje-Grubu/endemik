@@ -9,6 +9,8 @@
    Bitince çıkan linkten APK'yı telefona indirip kur.
 
 Notlar: Düzenleme motoru çevrimdışı çalışır (Claude gerekmez). PDF, telefonun paylaş menüsüyle kaydedilir.
-Uygulama arayüzü `assets/html.js` içindedir.
+Uygulama arayüzü `src/app.html` içindedir. Değiştirdikten sonra `node scripts/build-html.js` çalıştırın; bu komut `assets/html.js` dosyasını üretir.
+
+**Nasıl çalışır:** Yaz sekmesinde söylenen metin cümlelere bölünür. "…lazım, …gerekiyor, pazartesi, sınav" gibi cümleler **Görevler**'e (tarihiyle), konu anlatımları **Dersler**'e gider. Ders, cümledeki sözcüklerden bulunur (fotosentez → Fen, gazel → Edebiyat); o dersin sekmesi yoksa kendiliğinden açılır. "Fotosentez işledik" gibi cümleler konu başlığı olur. Her şey telefonda saklanır, internet gerekmez.
 
 **Önemli:** Mikrofon özelliği özel (native) modül kullanır, Expo Go'da ÇALIŞMAZ. Denemek için doğrudan APK üret (6. adım). Telefonda Google ses/konuşma servisi ve Türkçe dil paketi kurulu olmalı.
