@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import { View, useColorScheme, Vibration, Alert } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { WebView } from 'react-native-webview';
@@ -12,6 +12,8 @@ function Main() {
   const ins = useSafeAreaInsets();
   const dark = useColorScheme() === 'dark';
   const web = useRef(null);
+  // Uygulama içinden seçilen tema renkleri (üst/alt çubuklar da aynı renge boyanır)
+  const [renk, setRenk] = useState(null);
   const send = (d) => web.current && web.current.injectJavaScript('window.__mic&&window.__mic(' + JSON.stringify(d) + ');true;');
 
   useSpeechRecognitionEvent('start', () => send({ state: true }));
@@ -27,6 +29,7 @@ function Main() {
     try {
       const m = JSON.parse(e.nativeEvent.data);
       if (m.type === 'vibrate') Vibration.vibrate(500);
+      if (m.type === 'theme') { setRenk({ top: m.top, bottom: m.bottom, bg: m.bg }); return; }
       if (m.type === 'mic') {
         if (m.on) {
           const p = await ExpoSpeechRecognitionModule.requestPermissionsAsync();
@@ -51,7 +54,7 @@ function Main() {
   };
 
   return (
-    <View style={{ flex: 1, backgroundColor: '#5b5bf0', paddingTop: ins.top }}>
+    <View style={{ flex: 1, backgroundColor: renk ? renk.top : '#5b5bf0', paddingTop: ins.top }}>
       <StatusBar style="light" />
       <WebView
         ref={web}
@@ -61,9 +64,9 @@ function Main() {
         javaScriptEnabled
         domStorageEnabled
         injectedJavaScriptBeforeContentLoaded={`document.documentElement.setAttribute('data-theme','${dark ? 'dark' : 'light'}');true;`}
-        style={{ flex: 1, backgroundColor: dark ? '#0f1117' : '#f4f5fb' }}
+        style={{ flex: 1, backgroundColor: renk ? renk.bg : (dark ? '#0f1117' : '#f4f5fb') }}
       />
-      <View style={{ height: ins.bottom, backgroundColor: dark ? '#181b25' : '#ffffff' }} />
+      <View style={{ height: ins.bottom, backgroundColor: renk ? renk.bottom : (dark ? '#181b25' : '#ffffff') }} />
     </View>
   );
 }
