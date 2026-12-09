@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#5b5bf0">
 <title>NotAI & Odak</title>
 <style>
-:root{--bg:#f4f5fb;--card:#fff;--tx:#1b1d2a;--mu:#6b7090;--ac:#5b5bf0;--ac2:#8b5cf6;--bd:#e3e5f2;--ok:#16a34a;--in:#eef0fb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#f4f5fb;--card:#fff;--tx:#1b1d2a;--mu:#6b7090;--ac:#5b5bf0;--ac2:#8b5cf6;--bd:#e3e5f2;--ok:#16a34a;--in:#eef0fb;box-sizing:border-box}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1117;--card:#181b25;--tx:#eef0fa;--mu:#9aa0c0;--bd:#272b3c;--in:#212536}}
 :root[data-theme="dark"]{--bg:#0f1117;--card:#181b25;--tx:#eef0fa;--mu:#9aa0c0;--bd:#272b3c;--in:#212536}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -39,6 +39,10 @@ nav svg{display:block;margin:0 auto 2px}
 .msg{font-size:14px;color:var(--mu);margin-top:8px;min-height:20px}
 .ring{position:relative;width:260px;height:260px;margin:6px auto 12px}
 .ring svg{transform:rotate(-90deg)}
+.ring{touch-action:none;user-select:none;-webkit-user-select:none}
+.ring .th{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#fff;border:5px solid var(--ac);box-shadow:0 2px 8px rgba(0,0,0,.35);pointer-events:none}
+.ring.lock .th{display:none}
+.hint{font-size:12px;color:var(--mu);margin:-4px 0 10px}
 .ring .t{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .ring .t b{font-size:54px;font-variant-numeric:tabular-nums}
 .chips{display:flex;gap:8px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
@@ -151,10 +155,11 @@ header .ht{flex:1;min-width:0}
   <div class="card" style="text-align:center">
     <div class="chips" id="modes"></div>
     <input type="text" id="task" placeholder="Neye odaklanıyorsun?" style="text-align:center;margin-bottom:12px">
-    <div class="ring">
+    <div class="ring" id="ring">
       <svg width="260" height="260" viewBox="0 0 260 260"><circle cx="130" cy="130" r="118" fill="none" stroke="var(--bd)" stroke-width="12"/><circle id="arc" cx="130" cy="130" r="118" fill="none" stroke="var(--ac)" stroke-width="12" stroke-linecap="round" stroke-dasharray="741.4" stroke-dashoffset="0"/></svg>
-      <div class="t"><b id="tm">25:00</b><span id="lb" style="color:var(--mu)">Odak</span></div>
+      <div class="th" id="th"></div><div class="t"><b id="tm">25:00</b><span id="lb" style="color:var(--mu)">Odak</span></div>
     </div>
+    <div class="hint" id="hint">☝️ Süreyi değiştirmek için dış halkayı parmağınla çevir</div>
     <div class="dots" id="dots"></div>
     <div class="row"><button class="sec" id="rs">↺</button><button class="grow" id="st">Başlat</button><button class="sec" id="sk">⏭</button></div>
     <div class="chips" id="lens" style="margin-top:14px;margin-bottom:0"></div>
@@ -656,8 +661,11 @@ temaUygula();
 
 /* ODAK (pomodoro) */
 const MODES=[['Odak','f'],['Kısa mola','s'],['Uzun mola','l']];
-let focusLen=25,mode='f',left=25*60,end=0,run=false,tick=null,done=0;
-const dur=()=>mode==='f'?focusLen*60:mode==='s'?5*60:15*60;
+const LEN={f:25,s:5,l:15};
+let mode='f',left=25*60,end=0,run=false,tick=null,done=0;
+try{const l=JSON.parse(localStorage.getItem('odak.len')||'null');if(l)for(const k of['f','s','l'])if(l[k]>=1&&l[k]<=60)LEN[k]=Math.round(l[k]);left=LEN.f*60}catch(e){}
+const saveLen=()=>{try{localStorage.setItem('odak.len',JSON.stringify(LEN))}catch(e){}};
+const dur=()=>LEN[mode]*60;
 let stat={d:new Date().toDateString(),n:0,m:0};
 try{const s=JSON.parse(localStorage.getItem('odak')||'null');if(s&&s.d===stat.d)stat=s}catch(e){}
 const save=()=>{try{localStorage.setItem('odak',JSON.stringify(stat))}catch(e){}};
@@ -665,13 +673,15 @@ function chips(){
   const mo=$('#modes');mo.textContent='';
   MODES.forEach(([n,k])=>{const b=document.createElement('button');b.className='chip'+(k===mode?' on':'');b.textContent=n;b.onclick=()=>setMode(k);mo.appendChild(b)});
   const le=$('#lens');le.textContent='';
-  [15,25,45,60].forEach(v=>{const b=document.createElement('button');b.className='chip'+(v===focusLen?' on':'');b.textContent=v+' dk';b.onclick=()=>{focusLen=v;if(mode==='f'&&!run){left=dur()}chips();draw()};le.appendChild(b)});
+  [15,25,45,60].forEach(v=>{const b=document.createElement('button');b.className='chip'+(v===LEN[mode]?' on':'');b.textContent=v+' dk';b.onclick=()=>{if(run)return;LEN[mode]=v;saveLen();left=dur();chips();draw()};le.appendChild(b)});
   const d=$('#dots');d.textContent='';for(let i=0;i<4;i++){const e=document.createElement('i');if(i<done%4||(done&&done%4===0&&mode==='l'))e.className='f';d.appendChild(e)}
 }
 function draw(){
   const m=Math.floor(left/60),s=left%60;$('#tm').textContent=String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
   $('#lb').textContent=MODES.find(a=>a[1]===mode)[0];
-  $('#arc').style.strokeDashoffset=741.4*(1-left/dur());
+  const fr=Math.min(1,left/3600);$('#arc').style.strokeDashoffset=741.4*(1-fr);
+  const ang=(fr*360-90)*Math.PI/180;$('#th').style.transform='translate('+(118*Math.cos(ang)).toFixed(1)+'px,'+(118*Math.sin(ang)).toFixed(1)+'px)';
+  $('#ring').classList.toggle('lock',run);$('#hint').style.visibility=run?'hidden':'visible';
   $('#st').textContent=run?'Duraklat':'Başlat';
   $('#s1').textContent=stat.n;$('#s2').textContent=stat.m;
 }
@@ -680,7 +690,7 @@ function stop(){run=false;clearInterval(tick)}
 function beep(){try{window.ReactNativeWebView&&window.ReactNativeWebView.postMessage('{"type":"vibrate"}');const a=new AudioContext(),o=a.createOscillator();o.connect(a.destination);o.frequency.value=880;o.start();setTimeout(()=>{o.stop();a.close()},400);navigator.vibrate&&navigator.vibrate(300)}catch(e){}}
 function finish(){
   stop();beep();
-  if(mode==='f'){done++;stat.n++;stat.m+=focusLen;save();mode=done%4===0?'l':'s'}else mode='f';
+  if(mode==='f'){done++;stat.n++;stat.m+=LEN.f;save();mode=done%4===0?'l':'s'}else mode='f';
   left=dur();chips();draw();
 }
 function loop(){left=Math.max(0,Math.round((end-Date.now())/1000));draw();if(left<=0)finish()}
@@ -690,6 +700,30 @@ $('#st').onclick=()=>{
 };
 $('#rs').onclick=()=>{stop();left=dur();draw()};
 $('#sk').onclick=()=>{stop();mode=mode==='f'?'s':'f';left=dur();chips();draw()};
+/* Halkayı çevirerek süre ayarla: tam tur = 60 dk, alt yarı = 30 dk, sol çeyrek = 45, sağ çeyrek = 15 */
+(function(){
+  const ring=$('#ring');let drag=false,prev=0;
+  function dakika(ev){
+    const r=ring.getBoundingClientRect(),dx=ev.clientX-(r.left+r.width/2),dy=ev.clientY-(r.top+r.height/2);
+    let a=Math.atan2(dx,-dy)*180/Math.PI;if(a<0)a+=360;
+    let m=Math.round(a/6);
+    if(m>=59)m=60;if(m===0)m=prev>=30?60:1;          // tepe noktası: 60 ya da 1
+    if(prev>=50&&m<=10)m=60;           // saat yönünde tur tamamlanınca 60'ta kalsın
+    if(prev<=10&&m>=50)m=1;            // geri dönünce 1'de kalsın
+    return Math.max(1,Math.min(60,m));
+  }
+  ring.addEventListener('pointerdown',ev=>{
+    if(run)return;
+    const r=ring.getBoundingClientRect(),d=Math.hypot(ev.clientX-(r.left+r.width/2),ev.clientY-(r.top+r.height/2));
+    if(d<r.width*0.28)return;           // ortadaki yazıya dokunmak sayıyı değiştirmesin
+    drag=true;prev=LEN[mode];try{ring.setPointerCapture(ev.pointerId)}catch(e){}
+    ev.preventDefault();set(ev);
+  });
+  function set(ev){const m=dakika(ev);prev=m;if(m!==LEN[mode]){LEN[mode]=m;left=m*60;draw();try{navigator.vibrate&&navigator.vibrate(8)}catch(e){}}}
+  ring.addEventListener('pointermove',ev=>{if(drag){ev.preventDefault();set(ev)}});
+  const bit=()=>{if(!drag)return;drag=false;saveLen();chips();draw()};
+  ring.addEventListener('pointerup',bit);ring.addEventListener('pointercancel',bit);
+})();
 chips();draw();
 </script>
 </body>
