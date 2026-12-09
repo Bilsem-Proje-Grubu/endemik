@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { View, useColorScheme, Vibration, Alert } from 'react-native';
+import { View, useColorScheme, Vibration, Alert, Platform } from 'react-native';
+import * as Notifications from 'expo-notifications';
 import { StatusBar } from 'expo-status-bar';
 import { WebView } from 'react-native-webview';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -7,6 +8,30 @@ import * as Sharing from 'expo-sharing';
 import * as FileSystem from 'expo-file-system/legacy';
 import { ExpoSpeechRecognitionModule, useSpeechRecognitionEvent } from 'expo-speech-recognition';
 import html from './assets/html';
+
+Notifications.setNotificationHandler({
+  handleNotification: async () => ({ shouldShowBanner: true, shouldShowList: true, shouldPlaySound: true, shouldSetBadge: false }),
+});
+
+// Programdaki işler için hatırlatmaları telefona kurar (uygulama kapalıyken de çalar)
+async function hatirlatmalariKur(items) {
+  const izin = await Notifications.requestPermissionsAsync();
+  if (!izin.granted) return;
+  if (Platform.OS === 'android') {
+    await Notifications.setNotificationChannelAsync('program', {
+      name: 'Program hatırlatmaları', importance: Notifications.AndroidImportance.HIGH, vibrationPattern: [0, 300, 200, 300],
+    });
+  }
+  await Notifications.cancelAllScheduledNotificationsAsync();
+  const now = Date.now();
+  for (const it of items.slice(0, 60)) {
+    if (!(it.at > now + 2000)) continue;
+    await Notifications.scheduleNotificationAsync({
+      content: { title: it.title, body: it.body, sound: true },
+      trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date: new Date(it.at), channelId: 'program' },
+    });
+  }
+}
 
 function Main() {
   const ins = useSafeAreaInsets();
@@ -29,6 +54,7 @@ function Main() {
     try {
       const m = JSON.parse(e.nativeEvent.data);
       if (m.type === 'vibrate') Vibration.vibrate(500);
+      if (m.type === 'notif') { await hatirlatmalariKur(m.items || []); return; }
       if (m.type === 'theme') { setRenk({ top: m.top, bottom: m.bottom, bg: m.bg }); return; }
       if (m.type === 'mic') {
         if (m.on) {

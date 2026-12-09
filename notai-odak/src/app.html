@@ -198,6 +198,8 @@ input[type=range]{width:100%;accent-color:var(--ac)}
   <div class="card"><h2>Kart stili</h2><div class="seg" id="a-kart"><button data-v="d">Çerçeveli</button><button data-v="g">Gölgeli</button><button data-v="c">Cam</button></div></div>
   <div class="card"><h2>Yazı tipi</h2><div class="seg" id="a-font"><button data-v="s">Normal</button><button data-v="y" style="font-family:ui-rounded,'Arial Rounded MT Bold',system-ui">Yuvarlak</button><button data-v="k" style="font-family:Georgia,serif">Klasik</button><button data-v="m" style="font-family:ui-monospace,Consolas,monospace">Daktilo</button></div></div>
   <div class="card"><h2>Yazı boyutu</h2><div class="seg" id="a-boy"><button data-v="k" style="font-size:13px">Küçük</button><button data-v="n">Normal</button><button data-v="b" style="font-size:17px">Büyük</button></div></div>
+  <div class="card"><h2>Program hatırlatması</h2><div class="seg" id="a-hat"><button data-v="0">Kapalı</button><button data-v="5">5 dk önce</button><button data-v="15">15 dk önce</button><button data-v="30">30 dk önce</button></div>
+    <div class="msg">Programdaki her iş için, seçtiğin süre kala telefonuna bildirim gelir. Uygulama kapalıyken de çalışır. İlk seferde bildirim izni sorar.</div></div>
   <button class="sec" style="width:100%" id="a-sifirla">↺ Varsayılan temaya dön</button>
 </section>
 
@@ -747,6 +749,7 @@ function renderProg(){
     L.appendChild(c);
   }
   if(cur&&[...sel.options].some(o=>o.value===cur))sel.value=cur;else{const t=[...sel.options].find(o=>o.value===bug);if(t)sel.value=bug}
+  bildirimGonder();
 }
 $('#p-prev').onclick=()=>{if(pw>0){pw--;renderProg()}};
 $('#p-next').onclick=()=>{if(pw<3){pw++;renderProg()}};
@@ -756,6 +759,26 @@ $('#p-add').onclick=()=>{const t=$('#p-txt').value.trim(),m=$('#p-m');
   m.textContent=e?'Eklendi ✓':'Bu zaten programda.';if(e){$('#p-txt').value='';saveDb();renderProg()}};
 $('#p-txt').onkeydown=e=>{if(e.key==='Enter')$('#p-add').click()};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderProg()});
+/* ---------- Hatırlatma (bildirim) ---------- */
+let hat={dk:15};try{const h=JSON.parse(localStorage.getItem('notai.hat')||'null');if(h&&h.dk>=0)hat=h}catch(e){}
+let hatTimers=[];
+function bildirimPlan(){
+  const items=[],now=Date.now();
+  if(hat.dk>0)db.prog.forEach(e=>{
+    const ev=new Date(e.date+'T'+e.time+':00').getTime(),at=ev-hat.dk*60000;
+    if(isNaN(at)||at<=now||at>now+21*864e5)return;
+    items.push({at,title:'⏰ '+hat.dk+' dk sonra: '+e.text,body:gunAdi(e.date)+' saat '+e.time});
+  });
+  items.sort((a,b)=>a.at-b.at);return items;
+}
+function bildirimGonder(){
+  const items=bildirimPlan();
+  if(RN){try{window.ReactNativeWebView.postMessage(JSON.stringify({type:'notif',items}))}catch(e){}return}
+  hatTimers.forEach(clearTimeout);hatTimers=[];             // tarayıcıda: sayfa açıkken
+  if(!items.length||!window.Notification)return;
+  const goster=()=>items.filter(i=>i.at-Date.now()<864e5).forEach(i=>hatTimers.push(setTimeout(()=>{try{new Notification(i.title,{body:i.body})}catch(e){}},i.at-Date.now())));
+  if(Notification.permission==='granted')goster();else if(Notification.permission==='default')Notification.requestPermission().then(p=>{if(p==='granted')goster()});
+}
 /* ---------- Dersler ---------- */
 let secili=null;
 function renderDers(){
@@ -876,6 +899,8 @@ $('#a-veil').oninput=e=>{tema.veil=+e.target.value;temaKaydet()};
 $('#a-ozel').oninput=e=>{tema.ac=e.target.value;tema.ac2=ikinciRenk(e.target.value);temaKaydet()};
 $$('#a-mod button').forEach(b=>b.onclick=()=>{tema.mod=b.dataset.v;temaKaydet()});
 $$('#a-boy button').forEach(b=>b.onclick=()=>{tema.boy=b.dataset.v;temaKaydet()});
+$$('#a-hat button').forEach(b=>b.onclick=()=>{hat.dk=+b.dataset.v;try{localStorage.setItem('notai.hat',JSON.stringify(hat))}catch(e){}$$('#a-hat button').forEach(x=>x.classList.toggle('on',x===b));bildirimGonder()});
+$$('#a-hat button').forEach(b=>b.classList.toggle('on',+b.dataset.v===hat.dk));
 $('#a-sifirla').onclick=()=>{tema=Object.assign({},VARSAYILAN);temaKaydet()};
 $('#ayar-btn').onclick=()=>{$$('nav button').forEach(x=>x.classList.remove('on'));$$('.tab').forEach(t=>t.classList.toggle('on',t.id==='t-ayar'));document.querySelector('main').scrollTop=0};
 temaUygula();

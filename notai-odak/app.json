@@ -2,7 +2,7 @@
   "expo": {
     "name": "NotAI & Odak",
     "slug": "notai-odak",
-    "version": "1.4.0",
+    "version": "1.5.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/icon.png",
@@ -12,7 +12,7 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#6e5cf3"
       },
-      "versionCode": 6,
+      "versionCode": 7,
       "blockedPermissions": [
         "android.permission.SYSTEM_ALERT_WINDOW",
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -41,7 +41,13 @@
         }
       ],
       "expo-sharing",
-      "expo-status-bar"
+      "expo-status-bar",
+      [
+        "expo-notifications",
+        {
+          "color": "#5b5bf0"
+        }
+      ]
     ],
     "splash": {
       "image": "./assets/icon.png",
