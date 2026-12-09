@@ -99,6 +99,7 @@ header .ht{flex:1;min-width:0}
 .ozel input{width:52px;height:40px;border:1px solid var(--bd);border-radius:10px;padding:2px;background:var(--in)}
 .onizle{border-radius:16px;padding:14px;color:#fff;background:linear-gradient(135deg,var(--ac),var(--ac2));margin-bottom:14px}
 .onizle b{display:block;font-size:17px}.onizle span{font-size:13px;opacity:.9}
+@media(min-width:700px){html{background:var(--bd)}body{max-width:520px;margin:0 auto;box-shadow:0 0 40px rgba(0,0,0,.15)}header{border-radius:0 0 24px 24px}}
 </style>
 </head>
 <body>
@@ -185,7 +186,20 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
 });
 
 const mic=$('#mic');let micOn=false;
-mic.onclick=()=>window.ReactNativeWebView.postMessage(JSON.stringify({type:'mic',on:!micOn}));
+const RN=!!window.ReactNativeWebView;
+let rec=null;
+function webMic(){ // Tarayıcıda (site sürümü) konuşma tanıma
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){window.__mic({state:false,error:'Bu tarayıcı sesle yazmayı desteklemiyor. Chrome ya da Edge dene.'});return}
+  if(rec){rec.stop();return}
+  rec=new SR();rec.lang='tr-TR';rec.interimResults=true;rec.continuous=true;
+  rec.onstart=()=>window.__mic({state:true});
+  rec.onend=()=>{rec=null;window.__mic({state:false})};
+  rec.onerror=e=>{window.__mic({state:false,error:e.error==='not-allowed'?'Mikrofon izni verilmedi.':'Mikrofon hatası: '+e.error})};
+  rec.onresult=e=>{let ara='';for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)window.__mic({final:r[0].transcript});else ara+=r[0].transcript}if(ara)window.__mic({interim:ara})};
+  try{rec.start()}catch(e){rec=null}
+}
+mic.onclick=()=>RN?window.ReactNativeWebView.postMessage(JSON.stringify({type:'mic',on:!micOn})):webMic();
 window.__mic=function(d){
   if(d.state!==undefined){micOn=d.state;mic.textContent=micOn?'⏹':'🎤';mic.style.outline=micOn?'2px solid #ef4444':'';if(!micOn&&!d.error)$('#m1').textContent=''}
   if(d.interim){$('#m1').textContent='🎤 '+d.interim}
@@ -615,7 +629,8 @@ function sendPdf(n,m){
   try{const data=makePdf(render(style,n));
     const name=(n.title||'not').toLocaleLowerCase('tr').replace(/[çğıöşü]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u'})[c]).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)+'-'+style+'.pdf';
     let b='';for(let i=0;i<data.length;i+=8192)b+=String.fromCharCode.apply(null,data.subarray(i,i+8192));
-    window.ReactNativeWebView.postMessage(JSON.stringify({type:'pdf',name:name,b64:btoa(b)}));if(m)m.textContent='Paylaşım penceresi açılıyor…';
+    if(RN){window.ReactNativeWebView.postMessage(JSON.stringify({type:'pdf',name:name,b64:btoa(b)}));if(m)m.textContent='Paylaşım penceresi açılıyor…'}
+    else{const u=URL.createObjectURL(new Blob([data],{type:'application/pdf'})),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);if(m)m.textContent='PDF indirildi.'}
   }catch(e){if(m)m.textContent='PDF oluşturulamadı.'}
 }
 $('#pdfb').onclick=()=>{if(!last)return;
