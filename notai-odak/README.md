@@ -17,3 +17,8 @@ Uygulama arayüzü `src/app.html` içindedir. Değiştirdikten sonra `node scrip
 
 ## Site sürümü
 `node scripts/build-web.js` komutu `../public/notai` klasörüne tarayıcıda çalışan (PWA, çevrimdışı) sürümü üretir. Endemik sitesi gh-pages'e çıkınca uygulama `<site>/notai/` adresinde açılır. Tarayıcıda sesle yazma için Chrome/Edge gerekir; PDF'ler indirilir.
+
+## 1.4.0
+- **Haftalık program (Pzt–Paz):** "pazartesi sabah 8de uyanmam gerekiyor" gibi gün + saat içeren cümleler otomatik programa "Uyan" olarak yazılır. Program her pazartesi sıfırlanır (geçmiş haftalar silinir), gelecek haftalar 3 hafta ileriye kadar görülebilir.
+- **Manzara arka planları:** 8 adet uygulamaya özel çizim (telifsiz) + isteğe bağlı kendi fotoğrafın + perde ayarı.
+- **Yeni tema seçenekleri:** 20 renk, ikinci renk seçimi, köşe yuvarlaklığı, yazı tipi, kart stili (çerçeveli / gölgeli / cam).
